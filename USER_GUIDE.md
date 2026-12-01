@@ -1,35 +1,35 @@
-# Personal Endorsement Radar
+﻿# 个人版使用指南
 
-This is a local-first research workspace. GitHub contains the source code and an example watchlist; it is not a hosted collector. The app writes `data/personal-workspace.json` on the computer where it runs.
+这是一个本地优先的研究工作区。GitHub 保存源码和示例关注清单，不是在线运行的采集服务。应用在启动它的电脑上读写 `data/personal-workspace.json`。
 
-## Run locally
+## 本地运行
 
-1. Install Node.js 20 LTS or later from the official Node.js download page. Administrator access is not normally needed for a per-user installation.
-2. Download or clone this repository and open a terminal in `endorsement-radar-starter`.
-3. Run `npm install` once, then `npm run dev`.
-4. Open `http://localhost:3000` in a browser. Stop the app with Ctrl+C.
+1. 安装 Node.js 20 LTS 或更高版本；通常可以使用当前账户安装，不需要系统管理员权限。
+2. 下载或克隆仓库，在 `endorsement-radar` 目录打开终端。
+3. 首次运行执行 `npm install`，随后执行 `npm run dev`。
+4. 浏览器打开 `http://localhost:3000`。停止服务按 Ctrl+C。
 
-## Research workflow
+## 研究流程
 
-1. Add a brand or person and the regions you care about.
-2. Select that entity and generate the AI research prompt. Copy it to any web-enabled AI assistant.
-3. Ask the assistant to search public sources and return only JSON using `schemaVersion: 1`. The contract is in `docs/AI_HANDOFF.md`.
-4. Paste the JSON into the import box. Check each publisher, URL, region, and reason. Confirm the sources you want monitored.
-5. Press `检索刷新` when you want a check. The source list shows `等待首次成功刷新` until an enabled source is read successfully, then shows `已就绪`. A failed request does not count as a successful read.
-6. Review each activity at its original source. Open `人工核实` on a finding to set its activity dates and verification status. Saving dates recalculates whether it is upcoming, ongoing, recently ended, or ended; a date left blank remains unknown.
-7. The watchlist can be collapsed, filtered by target type, and sorted by name, type, or source count. Clicking a target filters activity findings; region buttons can be combined with that selection.
-8. For achievements or public controversy coverage, ask an AI to return the dossier JSON format in `docs/AI_HANDOFF.md`. Import it under Public dossier and open each source. This feature stores cited summaries; it does not independently verify them or claim that search results are exhaustive.
+1. 添加品牌、人物或组织，并填写关注地区。
+2. 在“AI 来源”中选择对象并生成来源发现提示词，复制给任何能检索网页的 AI。
+3. 要求 AI 按 `docs/AI_HANDOFF.md` 返回 `schemaVersion: 1` JSON，只提供公开候选来源。
+4. 粘贴 JSON，检查发布者、网址、地区与理由，再确认要启用的来源。
+5. 手动按刷新。来源读取成功后标记为“已就绪”；失败的来源不会算作成功。
+6. 打开活动原文，核对日期、地区和内容。在活动核实区设置起止日期及核实状态；留空的日期继续显示为待确认。
+7. 关注清单可折叠，能按类型筛选、按名称/类型/来源数排序。点击对象可筛选活动；地区筛选可以叠加。
+8. 在“公开资料”中生成成果和争议调查任务，交给网页检索 AI，再导入 JSON。逐条打开原文并核实。该功能不会独立验证内容，也不保证检索穷尽。
 
-## Data and privacy
+## 数据与隐私
 
-- The included sample list has 131 people, brands, and public source organizations tagged across mainland China, Hong Kong, Macau, and Taiwan. Ten official retail sources for selected food, tea, fashion, and beauty brands are enabled for manual refresh; the remaining new brands still need a reachable, confirmed source. Source inclusion does not imply a live campaign. See `docs/RESEARCH_BASELINE.md` for the source checks and limits.
-- Seed changes appear when the local workspace is first created. If `data/personal-workspace.json` already exists, the app preserves it; add new brands there manually or back up and intentionally recreate the workspace to load the updated seed.
-- The active watchlist, confirmed sources, findings, and dossier are stored in `data/personal-workspace.json`. Back up that file to preserve your work. Do not commit it if it contains private research notes.
-- Refresh is manual. There is no background schedule, AI API key, account connection, or hosted database.
-- Only public HTTPS pages are supported. Respect each publisher's terms and robots policy. Do not use this tool to bypass login, paywalls, access controls, or rate limits.
-- Avoid collecting sensitive personal information. A reported allegation is not an established fact; retain the publisher, source URL, date, and response context.
+- 示例清单覆盖大陆、香港、澳门和台湾的品牌、人物及组织，并包括餐饮、茶饮、咖啡、服装、美妆等类别。示例对象的存在不代表当前有活动。
+- 新示例只在首次创建个人工作区时载入。若 `data/personal-workspace.json` 已存在，应用保留它；新增种子不会覆盖个人数据。
+- 关注对象、确认来源、活动线索和公开资料写入 `data/personal-workspace.json`。请自行备份，含私人研究笔记时不要提交。
+- 刷新由用户手动触发。没有后台定时任务、AI API key、账户连接或托管数据库。
+- 仅支持公开 HTTPS 页面。遵守发布者条款与 robots 策略，不绕过登录、付费墙、访问控制或限流。
+- 尽量避免收集敏感个人信息。报道中的指控不是已成立事实；保留发布者、来源、日期和回应。
 
-## Verify
+## 检查项目
 
 ```bash
 npm run typecheck
@@ -38,4 +38,4 @@ npm run lint
 npm run build
 ```
 
-GitHub Pages cannot run the server-side refresh route. Keep this app local; GitHub is a source and backup location, not the running service.
+GitHub Pages 无法运行服务端刷新路由。GitHub 是源码和备份位置，不是运行服务。

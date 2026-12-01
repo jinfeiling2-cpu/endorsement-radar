@@ -1,54 +1,86 @@
-# Product README
+﻿# 代言价值雷达（Endorsement Radar）
 
-代言价值雷达（Endorsement Radar）是一个消费者优先的中文活动信息 MVP：帮助用户搜索人物、品牌和活动，查看来源、核实状态、参与条件、成本、风险与可能价值。
+一个面向个人使用的本地优先研究工具：把感兴趣的品牌、人物或组织整理成关注清单，接收公开来源，手动刷新活动线索，并把成果与公开争议信息作为带来源的研究记录保存下来。
 
-## 当前状态
+它的重点不是替用户自动判断“谁值得代言”，而是把发现、筛选、核对和留存证据的过程变得清楚、可重复。
 
-已实现：
+## 能做什么
 
-- Next.js App Router + TypeScript 页面骨架与响应式中文 UI
-- 人物页、品牌页，以及独立于单场活动的合作关系
-- 搜索（含人物别名）、类别/地区/低消费/即将到期筛选和空结果状态
-- 活动详情、来源证据、核实状态、过期判断、时区、成本与价值解释
-- 浏览器本地收藏、包含限制和来源的分享摘要
-- 线索提交：校验 http/https 与内网地址后进入本机待审队列，不公开
-- 官网白名单一键整理：香港（麦当劳、华为）和中国大陆（麦当劳、雀巢、海尔、安踏）以及 On 新闻室。每条标明站点范围和正文地点，默认只看香港去得了的。结果待核对，不写入首页
-- 官网新闻稿 JSON 导入；缺来源链接、摘录或核实状态时整批不发布
-- 关于与方法页、部署说明、单元测试
+- **关注清单**：添加品牌、人物和组织；按类型筛选，按名称、类型或来源数量排序，也可以删除对象。
+- **地区区分**：为对象和活动分别记录中国大陆（CN）、香港（HK）、澳门（MO）和台湾（TW）；活动页的明确地区优先于来源所在地，避免把香港活动误显示为大陆活动。
+- **AI 来源交接**：应用生成结构化任务，交给具备网页检索能力的 AI 寻找候选来源；应用校验 JSON、去重并让用户逐条确认后才启用。
+- **手动活动刷新**：只访问已确认的 HTTPS 来源，遵守 `robots.txt`，在同一站点内寻找活动详情页，提取标题、正文、JSON-LD Event 和日期。
+- **活动核实**：按进行中、即将开始、近期结束和日期待确认分组；用户可以打开原文、补录起止日期并标记未核实、已确认、存疑或已过期。
+- **成果与争议资料**：为单个对象生成独立的调查任务，导入 AI 返回的带来源 JSON，分别保存成就、报道中的争议、证据级别、回应和复核状态。
+- **本地数据**：个人关注清单、来源、活动结果和公开资料写入本机 `data/personal-workspace.json`，不会自动上传。
+- **示例数据**：仓库包含覆盖大陆、港澳台的品牌、人物和餐饮、奶茶、咖啡、服装等示例清单，便于首次启动后立即体验。
 
-演示数据全部明确标注。另有 12 条体育代言记录来自品牌官网或公司新闻稿，只保留短摘录和原文链接，核对日期为 2026-10-30。页面没写的价格和结束日期标为未确认。当前实现不需要 AI API Key，也不抓取社交平台。
+## 使用前提
 
-## Current product and local use
+这是一个需要下载运行的个人本地应用。GitHub 仓库保存源码、示例数据和文档，GitHub 页面本身不会运行刷新接口。它也不是通用搜索引擎：来源发现依赖外部网页检索 AI，活动刷新只读取用户确认过的来源。
 
-The current version is a personal, local-first workspace. GitHub stores the source and example watchlist; the server-side refresh runs only on the computer where you start the app. Add an entity, use the versioned AI handoff to find candidate sources, confirm those sources, and press the refresh button when you want a check. See [USER_GUIDE.md](USER_GUIDE.md) and [docs/AI_HANDOFF.md](docs/AI_HANDOFF.md).
+## 快速开始
 
-The **Public dossier** tab generates a separate research task for achievements and public concerns. It directs web-enabled research toward regional regulators, courts, consumer-protection bodies, industry organizations, and independent newsrooms. Company statements are treated as responses, not as the main source for discovering controversies. Paste the returned JSON into the app and verify original sources before relying on any item. This app does not run general web search or automatically refresh dossier records, and an empty search does not establish that no concerns exist.
-
-The personal workspace is written to `data/personal-workspace.json` when the app runs locally. That file, `.env` files, caches, and build output are excluded by `.gitignore`; only example watchlists and source code should be committed. Do not deploy this local workspace app as a shared public service without adding authentication, persistent storage, and server-side access controls.
-
-The previous catalogue pages and collector are experimental legacy code. The personal watchlist does not publish findings automatically. Example names are not endorsement claims.
-
-The starter watchlist now includes 131 targets, including 46 additional quick-service restaurant, tea/coffee, fashion, and beauty brands in `data/retail-watchlist.json`. Eleven retail sources are included in `data/retail-source-addon.json`; the added Hong Kong Starbucks storefront exposes named seasonal product collections, while ten original retail sites passed the prior reachability and robots checks. This source count does not mean all 131 brands are covered or that any current campaign has been verified. New seed entries load only when no personal workspace file exists. See `docs/RESEARCH_BASELINE.md` for coverage and limits.
-
-Each finding now stores its market separately from the entity's overall markets. Explicit market names in the linked copy take priority; otherwise the confirmed source market is shown as an inference, and unknown markets stay unassigned. CN/HK/MO/TW filters operate on each finding's market, preventing mainland items from appearing as Hong Kong activities merely because the brand operates in both places. The extractor rejects generic navigation links, supports named seasonal links and JSON-LD Event metadata, and checks up to 30 same-host candidate detail pages per refresh, subject to HTTPS, robots.txt, and same-origin redirect checks. Clear recruitment, franchise policy, investor, supply-chain, and catalogue pages are filtered from activity leads. This remains a shallow source crawler, not general web search; JavaScript-only pages, blocked sites, or missing robots files can still yield no results. For people, useful source discovery often starts from management studios/agencies, official event organizers, sports bodies, brand endorsement releases, and verified official accounts; AI discovery and manual confirmation remain part of the workflow.
-
-## Run
+需要 Node.js 18.17 或更高版本（推荐 Node.js 20 LTS）。不需要管理员权限时，可以使用当前账户安装 Node.js。
 
 ```bash
+git clone https://github.com/jinfeiling2-cpu/endorsement-radar.git
+cd endorsement-radar
 npm install
 npm run dev
 ```
 
-质量检查：
+浏览器打开 `http://localhost:3000`。停止服务使用 `Ctrl+C`。
+
+### 第一次使用
+
+1. 在关注清单中选择一个示例对象，或添加品牌、人物、组织并填写地区。
+2. 在“AI 来源”区域生成任务，把提示词交给可以访问网页的 AI。
+3. 要求 AI 只返回 `schemaVersion: 1` 的 JSON 来源清单；格式见 [`docs/AI_HANDOFF.md`](docs/AI_HANDOFF.md)。
+4. 将 JSON 粘贴回应用，检查发布者、网址、地区和用途，再确认要启用的来源。
+5. 按下手动刷新。来源状态从“等待检查”变为“已就绪”后，查看活动分组。
+6. 打开活动原文，核对活动日期、地区和内容；在“人工核实”中保存日期和核实状态。
+7. 需要了解对象的成果或公开争议时，在“公开资料”中生成调查任务，交给网页检索 AI，再导入带引用的 JSON。
+
+活动刷新不会自动运行，也不会因为没有找到结果就断言“没有活动”或“没有争议”。
+
+## 红黑榜（公开资料）
+
+“公开资料”是研究档案，不是司法裁决或自动评分。调查任务会要求 AI 优先检索监管部门、法院或裁判文书、消费者保护机构、行业组织和独立媒体；公司主页主要用于确认成果或记录当事方回应，不是发现争议的主要渠道。
+
+导入时应保留原文链接、发布时间、事件发生时间、证据状态和回应。对未经证实的说法使用 `allegation` 或 `unverified`，不要把“没有搜到”写成“没有问题”。完整字段和示例见 [`docs/AI_HANDOFF.md`](docs/AI_HANDOFF.md)。
+
+## 主干技术与文档
+
+如果希望把它作为个人技术项目来学习，建议按以下顺序阅读：
+
+1. [`docs/PROJECT_GUIDE.md`](docs/PROJECT_GUIDE.md)：主干技术、核心原理图、数据流、项目结构、AI 协作过程和可继续学习的方向。
+2. [`USER_GUIDE.md`](USER_GUIDE.md)：面向使用者的操作手册、数据位置和隐私边界。
+3. [`docs/AI_HANDOFF.md`](docs/AI_HANDOFF.md)：来源发现和公开资料调查的 JSON 合同。
+4. [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)：当前实现的架构索引。
+5. [`docs/RESEARCH_BASELINE.md`](docs/RESEARCH_BASELINE.md)：示例清单、来源覆盖和研究限制。
+
+技术栈是 Next.js App Router、React、TypeScript、Zod、Node.js 文件存储和 Vitest。项目同时保留了早期的目录型示例代码；当前个人工作区主要由 `src/components/dashboard.tsx`、`src/app/api/*`、`src/lib/workspace*` 和 `src/lib/crawl/*` 驱动。
+
+## 常用命令
 
 ```bash
-npm run typecheck
-npm test
-npm run build
+npm run dev       # 开发服务器
+npm run typecheck # TypeScript 类型检查
+npm test          # Vitest 测试
+npm run lint      # ESLint
+npm run build     # Next.js 生产构建
 ```
 
-如果当前环境无法访问 npm registry，需要先在有网络的环境安装依赖，再运行上述命令；本次自动化运行记录见 `CHANGELOG.md` 和 `DEPLOYMENT.md`。
+## 数据、隐私与限制
 
-## 发布边界
+- `data/personal-workspace.json`、抓取缓存、`.env` 和构建产物被 `.gitignore` 排除，不应提交到公开仓库。
+- 示例清单不代表品牌或人物已经有正在进行的活动，也不代表任何背书结论。
+- 刷新只处理启用的公开 HTTPS 来源，不登录、不绕过付费墙或访问控制，不执行发布者 JavaScript，不规避限流。
+- 日期提取和活动筛选是启发式的；JavaScript-only 页面、不可访问页面、缺少 `robots.txt` 的站点可能没有结果。
+- 本应用没有身份认证、多人权限和云端数据库。不要把它直接部署成公开服务；若要多人使用，需要加入认证、隔离存储、速率限制和审计。
+- 公开资料包含未决指控时必须保留证据等级和回应，避免把报道、传闻或相似姓名对象混为事实。
 
-本仓库没有执行公开部署。真实数据源、账号、域名、付费服务、API Key、个人数据采集和公开发布都需要项目所有者单独批准。
+## 项目状态
+
+这是一个可以本地运行、测试和继续扩展的个人 MVP。它已经把“清单 → 来源 → 手动刷新 → 人工核实 → 研究档案”这条主流程跑通；更广泛的自动发现、持续调度、复杂网页渲染和多人协作仍属于后续方向。

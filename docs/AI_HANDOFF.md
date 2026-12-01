@@ -1,8 +1,8 @@
-# AI Handoff Format
+﻿# AI 交接格式
 
-The handoff is versioned JSON. Use HTTPS source URLs and return candidate sources only. The user reviews and confirms candidates before the app enables them.
+本应用把外部 AI 当作研究协作者，而不是可信数据源。提示词由应用按对象和地区生成；AI 返回候选 JSON；应用做结构校验；用户打开原文并确认。格式示例和合作过程见 [`PROJECT_GUIDE.md`](PROJECT_GUIDE.md)。
 
-## Source discovery output
+## 来源发现输出
 
 ```json
 {
@@ -20,16 +20,16 @@ The handoff is versioned JSON. Use HTTPS source URLs and return candidate source
       "publisher": "Example Brand newsroom",
       "kind": "official",
       "language": "en",
-      "region": "Global",
+      "region": "HK",
       "reason": "Official newsroom with event announcements"
     }
   ]
 }
 ```
 
-`type` is `brand`, `person`, or `organization`. Source `kind` is `official`, `news`, `calendar`, or `other`. Every source requires a publisher and a reason. AI output is untrusted input; the app validates its shape, while the user checks the actual site and confirms it.
+`type` 是 `brand`、`person` 或 `organization`。来源 `kind` 是 `official`、`news`、`calendar` 或 `other`。每项必须有 `publisher` 和 `reason`。应用验证 JSON 形状、HTTPS 地址和对象匹配；用户仍要打开网站检查内容、地区和用途后再启用。
 
-## Public dossier output
+## 成果与争议资料输出
 
 ```json
 {
@@ -50,19 +50,19 @@ The handoff is versioned JSON. Use HTTPS source URLs and return candidate source
 }
 ```
 
-`kind` is `achievement` or `reported-concern`. `evidenceStatus` is `official-record`, `reported`, `allegation`, `response`, or `unverified`. Do not turn allegations into facts, infer guilt, merge people with similar names, or report "no concerns" from an empty search. Include responses and corrections where available. Each item must have a source URL.
+`kind` 是 `achievement` 或 `reported-concern`。`evidenceStatus` 是 `official-record`、`reported`、`allegation`、`response` 或 `unverified`。可选字段有 `reviewStatus`、`eventAt`、`responseSummary`、`responseUrl` 和 `lastReviewedAt`。每项都要有原文 URL 和发布者。
 
-The dashboard's **公开资料摘要** tab can generate a separate investigation task for a selected person or brand. This task is not part of activity refresh and does not use the entity's company homepage as the main controversy-discovery source. It points the researcher toward regional regulators, courts, consumer-protection bodies, relevant industry organizations, and independent newsrooms; the company or person's statement is captured as a response. The suggested default lookback is 36 months, with ongoing cases and material historical matters included where relevant. Use evidence-based scope rather than filling a quota.
+## 调查原则
 
-Optional record fields:
+- 对争议优先查询监管部门、法院/裁判文书、消费者保护机构、相关行业组织和独立新闻媒体。
+- 公司或人物的主页、声明适合核实成果或记录回应，不是发现争议的主要来源。
+- 不得把指控改写成已证实事实，不得推断有罪，不得合并同名人物。
+- 对有争议事项，记录程序状态、纠正信息、当事方回应和日期。
+- “没有找到符合条件的记录”不等于“没有争议”。
+- AI 研究摘要是线索，不是自动红黑榜结论；使用前要核对身份与原文。
 
-- `reviewStatus`: `needs-review`, `checked`, `disputed`, or `closed`.
-- `eventAt`: date the underlying event occurred, distinct from `publishedAt`.
-- `responseSummary` and `responseUrl`: the subject's response, correction, or appeal where available.
-- `lastReviewedAt`: when a person last opened and checked the original sources.
+应用的“公开资料”标签页会生成单个对象的调查任务。这与活动刷新分开；应用本身不运行通用网页搜索，也不会自动更新 dossier。
 
-An AI-generated report is a research lead, not a verified ranking. Confirm identity and original sources before relying on a record. For a contested matter, seek independent corroboration or authoritative primary records, include procedural status and responses, and label allegations as allegations. “No qualifying records found in this search” is not evidence that no concerns exist. The application itself does not run general web search or schedule dossier updates; give the generated task to a web-enabled AI and import its JSON response.
+## 活动刷新范围
 
-## Refresh scope
-
-Refresh fetches only confirmed source URLs. The current extractor follows same-host links and displays candidates; it is not a general web search engine. It does not log in, execute publisher JavaScript, or bypass restrictions. Date extraction is heuristic; inspect original pages before relying on classifications.
+刷新只访问用户确认并启用的来源 URL。当前解析器遵守 HTTPS、DNS/私网地址及 `robots.txt` 检查，检查同站链接和 JSON-LD Event，日期解析属于启发式。它不会登录、执行发布者 JavaScript 或绕过访问限制。网页检索 AI 负责发现候选来源，刷新按钮负责有限读取；原文内容仍需人工核对。
