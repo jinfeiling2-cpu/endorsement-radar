@@ -1,0 +1,366 @@
+{
+  "people": [
+    {
+      "id": "p-wang",
+      "name": "王楚钦",
+      "aliases": [],
+      "field": "乒乓球",
+      "officialUrls": []
+    },
+    {
+      "id": "p-sun",
+      "name": "孙颖莎",
+      "aliases": [],
+      "field": "乒乓球",
+      "officialUrls": []
+    },
+    {
+      "id": "p-iga",
+      "name": "Iga Świątek",
+      "aliases": ["Świątek"],
+      "field": "网球",
+      "officialUrls": []
+    },
+    {
+      "id": "p-kyrie",
+      "name": "凯里·欧文",
+      "aliases": ["Kyrie Irving", "凱里·歐文"],
+      "field": "篮球",
+      "officialUrls": []
+    },
+    {
+      "id": "p-klay",
+      "name": "克莱·汤普森",
+      "aliases": ["Klay Thompson", "China Klay"],
+      "field": "篮球",
+      "officialUrls": []
+    }
+  ],
+  "brands": [
+    {
+      "id": "b-mcd",
+      "name": "麦当劳中国",
+      "category": "餐饮",
+      "officialUrls": ["https://www.mcdonalds.com.cn/news/20250319-McD-Brand-Ambassador"]
+    },
+    {
+      "id": "b-haier",
+      "name": "海尔",
+      "category": "家电",
+      "officialUrls": ["https://www.haier.com/about_haier/xinwen/20261013_295502.shtml"]
+    },
+    {
+      "id": "b-hfc",
+      "name": "徐福记",
+      "category": "食品",
+      "officialUrls": ["https://www.nestle.com.cn/media/pressreleases/20251021-hfc-officially-announces-new-brand-ambassadors-for-qiqiao-and-quman-guo-brands"]
+    },
+    {
+      "id": "b-on",
+      "name": "On",
+      "category": "运动服饰",
+      "officialUrls": ["https://press.on-running.com/on-brings-iga-swiatek-and-chinese-fans-together-in-beijing"]
+    },
+    {
+      "id": "b-anta",
+      "name": "安踏",
+      "category": "运动用品",
+      "officialUrls": ["https://anta.com/blogs/newsroom/anta-x-klay-thompson-lifetime-partnership-officially-announced"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mcd",
+      "url": "https://www.mcdonalds.com.cn/news/20250319-McD-Brand-Ambassador",
+      "publisher": "麦当劳中国官网",
+      "publishedAt": "2025-03-19",
+      "capturedAt": "2026-10-30",
+      "sourceType": "official",
+      "excerpt": "麦当劳中国今日正式宣布，中国乒乓球运动员王楚钦成为品牌代言人。",
+      "accessRights": "官网公开新闻稿，仅保留短摘录并链接原文"
+    },
+    {
+      "id": "src-haier",
+      "url": "https://www.haier.com/about_haier/xinwen/20261013_295502.shtml",
+      "publisher": "海尔官网",
+      "publishedAt": "2026-10-13",
+      "capturedAt": "2026-10-30",
+      "sourceType": "official",
+      "excerpt": "10月13日，海尔正式官宣孙颖莎成为全球品牌代言人。",
+      "accessRights": "官网公开新闻稿，仅保留短摘录并链接原文"
+    },
+    {
+      "id": "src-nestle",
+      "url": "https://www.nestle.com.cn/media/pressreleases/20251021-hfc-officially-announces-new-brand-ambassadors-for-qiqiao-and-quman-guo-brands",
+      "publisher": "雀巢中国官网",
+      "publishedAt": "2025-10-21",
+      "capturedAt": "2026-10-30",
+      "sourceType": "official",
+      "excerpt": "10月20日，徐福记重磅官宣奇巧、趣满果成为其新代言产品。",
+      "accessRights": "官网公开新闻稿，仅保留短摘录并链接原文"
+    },
+    {
+      "id": "src-on",
+      "url": "https://press.on-running.com/on-brings-iga-swiatek-and-chinese-fans-together-in-beijing",
+      "publisher": "On 品牌新闻室",
+      "publishedAt": "2026-09-29",
+      "capturedAt": "2026-10-30",
+      "sourceType": "official",
+      "excerpt": "On welcomed Iga Świątek to Beijing for her first in-person gathering with Chinese fans.",
+      "accessRights": "官网公开新闻稿，仅保留短摘录并链接原文"
+    },
+    {
+      "id": "src-anta-kai",
+      "url": "https://ir.anta.com/tc/news_detail.php?id=132238",
+      "publisher": "安踏体育投资者关系新闻稿",
+      "publishedAt": "2024-03-11",
+      "capturedAt": "2026-10-30",
+      "sourceType": "official",
+      "excerpt": "安踏欧文一代于3月7日在北京王府井旗舰店进行中国区首发，中国首发价格为人民币899元。",
+      "accessRights": "公司新闻稿，仅保留短摘录并链接原文"
+    },
+    {
+      "id": "src-anta-klay",
+      "url": "https://anta.com/blogs/newsroom/anta-x-klay-thompson-lifetime-partnership-officially-announced",
+      "publisher": "安踏官网新闻室",
+      "capturedAt": "2026-10-30",
+      "sourceType": "official",
+      "excerpt": "ANTA officially announced a lifetime partnership with ANTA Basketball athlete Klay Thompson.",
+      "accessRights": "官网公开新闻稿，仅保留短摘录并链接原文"
+    }
+  ],
+  "endorsements": [
+    {
+      "id": "en-mcd",
+      "personId": "p-wang",
+      "brandId": "b-mcd",
+      "type": "品牌代言人",
+      "startedAt": "2025-03-19",
+      "status": "verified",
+      "sourceIds": ["src-mcd"],
+      "verifiedAt": "2026-10-30",
+      "notes": "只核实 2025-03-19 的官宣。页面脚注写明此处麦当劳品牌指汉堡、小食、甜品及饮料（不含咖啡）。未写明合作结束日期，不代表截至 2026-10-30 仍在进行。",
+      "demo": false
+    },
+    {
+      "id": "en-haier",
+      "personId": "p-sun",
+      "brandId": "b-haier",
+      "type": "全球品牌代言人",
+      "startedAt": "2026-10-13",
+      "status": "verified",
+      "sourceIds": ["src-haier"],
+      "verifiedAt": "2026-10-30",
+      "notes": "正文写明官宣和主题“爱莎莎 AI在家”。页面未写消费者可参与的时间、地区或优惠。未写明合作结束日期。页面上方另有 AI 导读，事实只依据正文官宣句。",
+      "demo": false
+    },
+    {
+      "id": "en-hfc",
+      "personId": "p-sun",
+      "brandId": "b-hfc",
+      "type": "奇巧、趣满果品牌代言",
+      "startedAt": "2025-10-20",
+      "status": "verified",
+      "sourceIds": ["src-nestle"],
+      "verifiedAt": "2026-10-30",
+      "notes": "新闻稿写明孙颖莎在代言美禄运动力量饼干 168 天后，升级为雀巢品牌代言人（糖巧饼干类），并于 10 月 20 日官宣奇巧、趣满果。168 天对应的起始日期页面没有写成公历，这里不推算。未写明合作结束日期。",
+      "demo": false
+    },
+    {
+      "id": "en-kyrie",
+      "personId": "p-kyrie",
+      "brandId": "b-anta",
+      "type": "篮球代言人兼首席创意官",
+      "status": "verified",
+      "sourceIds": ["src-anta-kai"],
+      "verifiedAt": "2026-10-30",
+      "notes": "2024-03-11 的公司新闻稿确认这一身份。该页没有写明签约日，也没有写明合作结束日期。",
+      "demo": false
+    },
+    {
+      "id": "en-klay",
+      "personId": "p-klay",
+      "brandId": "b-anta",
+      "type": "终身合作",
+      "status": "verified",
+      "sourceIds": ["src-anta-klay"],
+      "verifiedAt": "2026-10-30",
+      "notes": "页面称这是安踏篮球首个终身代言协议，并写明签约当日开设洛杉矶比佛利山庄北美首店、发布 KT11 Player Edition “Make it Forever”。未写明公历日期，只写明与 2026 NBA 全明星周末同期。本站未核合同，也不把终身表述当成已核实的当前消费优惠。",
+      "demo": false
+    }
+  ],
+  "events": [
+    {
+      "id": "e-mcd-sticker",
+      "title": "麦当劳王楚钦同款贴纸兑换",
+      "description": "官网写明可在指定日期领取贴纸兑换券，再到餐厅凭券领取贴纸。",
+      "personIds": ["p-wang"],
+      "brandIds": ["b-mcd"],
+      "category": "体验",
+      "startAt": "2025-03-19T17:11:00+08:00",
+      "endAt": "2025-03-22T23:59:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "regions": ["麦当劳餐厅"],
+      "participationRules": [
+        "3月19日至21日每日17:11起，可通过麦当劳官方App或小程序领取贴纸兑换券",
+        "3月21日及22日在麦当劳餐厅凭券领取",
+        "是否需要消费未写明"
+      ],
+      "sourceIds": ["src-mcd"],
+      "verificationStatus": "expired",
+      "lastCheckedAt": "2026-10-30",
+      "costNotes": ["交通时间需自理", "贴纸和券都不构成现金收益"],
+      "riskFlags": ["领取窗口已过，不应视为仍可参与", "此处麦当劳品牌按页面脚注，不含咖啡"],
+      "valueDimensions": ["experiential", "social"],
+      "valueExplanation": "页面描述的是限时领取贴纸，不是折扣承诺。日期已过。",
+      "demo": false
+    },
+    {
+      "id": "e-mcd-feast",
+      "title": "麦当劳“王之盛宴”尝新餐",
+      "description": "官网写明尝新餐有预售，并在两天内于约 6500 家餐厅供应限量套餐和海报等礼遇。",
+      "personIds": ["p-wang"],
+      "brandIds": ["b-mcd"],
+      "category": "体验",
+      "startAt": "2025-03-19T17:11:00+08:00",
+      "endAt": "2025-03-23T23:59:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "regions": ["全国约6500家麦当劳餐厅"],
+      "participationRules": [
+        "3月19日17:11起开放预售",
+        "3月22日及23日可到餐厅享用限量新品套餐，并获得海报等礼遇",
+        "套餐价格未写明"
+      ],
+      "sourceIds": ["src-mcd"],
+      "verificationStatus": "expired",
+      "lastCheckedAt": "2026-10-30",
+      "costNotes": ["需要购买套餐，价格未写明", "交通时间需自理"],
+      "riskFlags": ["供应日期已过，不应视为仍可参与"],
+      "valueDimensions": ["experiential"],
+      "valueExplanation": "这是限时套餐体验。页面没有写省下多少钱，不能当成优惠收益。",
+      "demo": false
+    },
+    {
+      "id": "e-mcd-menu",
+      "title": "麦当劳“王之宝藏”系列新品",
+      "description": "官网写明 3 月 24 日起全国门店推出三款新品。没有写售价和结束日期。",
+      "personIds": ["p-wang"],
+      "brandIds": ["b-mcd"],
+      "category": "体验",
+      "startAt": "2025-03-24T00:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "regions": ["麦当劳全国门店"],
+      "participationRules": [
+        "3月24日起推出王之爆冲脆鸡腿堡、王之嘭香甜辣V翅及王之新星麦旋风",
+        "售价、结束日期和是否必须购买均未写明"
+      ],
+      "sourceIds": ["src-mcd"],
+      "verificationStatus": "pending",
+      "lastCheckedAt": "2026-10-30",
+      "costNotes": ["售价未确认"],
+      "riskFlags": ["结束时间未确认，不要默认现在还能买到同款"],
+      "valueDimensions": ["experiential"],
+      "valueExplanation": "只确认新品曾被官宣上市。没有价格和结束日期，就不能判断现在是否还能参与，更不能算省钱。",
+      "demo": false
+    },
+    {
+      "id": "e-mcd-gift",
+      "title": "麦当劳“王之宝藏”限定周边",
+      "description": "官网写明 3 月 29 日起发布像素公仔、拍立得写真等周边。渠道、售价和结束日期都没有写。",
+      "personIds": ["p-wang"],
+      "brandIds": ["b-mcd"],
+      "category": "体验",
+      "startAt": "2025-03-29T00:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "regions": ["未写明"],
+      "participationRules": [
+        "3月29日起发布王楚钦像素公仔、拍立得写真等限定周边",
+        "购买渠道、售价和结束日期未写明"
+      ],
+      "sourceIds": ["src-mcd"],
+      "verificationStatus": "pending",
+      "lastCheckedAt": "2026-10-30",
+      "costNotes": ["售价未确认", "渠道未确认"],
+      "riskFlags": ["不要根据官宣推断现在仍可购买"],
+      "valueDimensions": ["experiential", "social"],
+      "valueExplanation": "周边可能有收藏或社交意义。页面没有写清怎么买、多少钱、卖到何时。",
+      "demo": false
+    },
+    {
+      "id": "e-on-beijing",
+      "title": "On 北京三里屯店 Iga Świątek 见面",
+      "description": "品牌新闻室写明 2026 年 9 月 28 日在北京三里屯店举行她与中国球迷和当地网球社群的首次线下见面。",
+      "personIds": ["p-iga"],
+      "brandIds": ["b-on"],
+      "category": "社交",
+      "startAt": "2026-09-28T00:00:00+08:00",
+      "endAt": "2026-09-28T23:59:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "regions": ["北京", "北京三里屯店"],
+      "participationRules": [
+        "见面安排在 2026 年 9 月 28 日",
+        "页面未写明报名方式、名额、门票或是否需要购买",
+        "具体钟点未写明"
+      ],
+      "sourceIds": ["src-on"],
+      "verificationStatus": "expired",
+      "lastCheckedAt": "2026-10-30",
+      "costNotes": ["费用未写明", "交通时间需自理"],
+      "riskFlags": ["当天已过，不应视为仍可报名", "页面没有写她是否为品牌代言人，这里只记录这场见面"],
+      "valueDimensions": ["social", "experiential", "emotional"],
+      "valueExplanation": "这是一场已经结束的线下见面。情绪和社交价值是主观的，页面没有写经济优惠。",
+      "demo": false
+    },
+    {
+      "id": "e-hfc-gift",
+      "title": "徐福记奇巧代言人定制礼盒",
+      "description": "雀巢中国新闻稿写明三款奇巧定制礼盒的购买平台，以及另一款减糖产品的上市渠道。售价没有写。",
+      "personIds": ["p-sun"],
+      "brandIds": ["b-hfc"],
+      "category": "体验",
+      "startAt": "2025-10-20T00:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "regions": ["徐福记官方旗舰店", "山姆会员店"],
+      "participationRules": [
+        "休闲奇巧款、秋游奇巧款、活力奇巧款可通过京东、阿里、拼多多、抖音的徐福记官方旗舰店购买",
+        "礼盒周边包括代言人小卡、毛毡包、沾沾乐、贴纸、徽章",
+        "减糖50%奇巧威化黑巧克力新闻稿称已在山姆会员店上市",
+        "售价和结束日期未写明"
+      ],
+      "sourceIds": ["src-nestle"],
+      "verificationStatus": "pending",
+      "lastCheckedAt": "2026-10-30",
+      "costNotes": ["需要购买", "售价未确认"],
+      "riskFlags": ["不要默认现在仍有货", "品牌对减糖和原料的表述未经本站核实，不构成健康承诺"],
+      "valueDimensions": ["experiential", "social"],
+      "valueExplanation": "礼盒和周边可能有收藏或分享意义。页面没有写优惠金额，不能把购买说成省钱。",
+      "demo": false
+    },
+    {
+      "id": "e-anta-kai",
+      "title": "安踏欧文一代北京王府井首发",
+      "description": "公司新闻稿写明 2024 年 3 月 7 日在北京王府井旗舰店进行中国区首发，并写明首发价格。",
+      "personIds": ["p-kyrie"],
+      "brandIds": ["b-anta"],
+      "category": "体验",
+      "startAt": "2024-03-07T00:00:00+08:00",
+      "endAt": "2024-03-07T23:59:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "regions": ["北京", "北京王府井旗舰店"],
+      "participationRules": [
+        "2024年3月7日（北京时间）中国区首发",
+        "新闻稿写明中国首发价格为人民币899元",
+        "3月9日起新闻稿还列出上海、广州、杭州、厦门、成都、武汉等地开售",
+        "页面未写明现在是否仍以此价格销售"
+      ],
+      "sourceIds": ["src-anta-kai"],
+      "verificationStatus": "expired",
+      "lastCheckedAt": "2026-10-30",
+      "costNotes": ["899元是新闻稿中的首发标价，不是折扣", "交通时间需自理"],
+      "riskFlags": ["首发日已过", "不要把标价理解成节省金额"],
+      "valueDimensions": ["experiential", "learning"],
+      "valueExplanation": "首发提供了到店了解签名球鞋的机会。899元是当时写出的价格，不是已核实的省钱收益。",
+      "demo": false
+    }
+  ]
+}

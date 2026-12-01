@@ -1,0 +1,891 @@
+{
+  "schemaVersion": 1,
+  "description": "Consumer-facing retail brand targets for source discovery. Inclusion is not evidence of an active promotion, endorsement, or verified event frequency.",
+  "entities": [
+    {
+      "id": "brand-mcdonalds",
+      "name": "McDonald's",
+      "type": "brand",
+      "aliases": [
+        "\u9ea6\u5f53\u52b3"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-kfc",
+      "name": "KFC",
+      "type": "brand",
+      "aliases": [
+        "\u80af\u5fb7\u57fa"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-pizza-hut",
+      "name": "Pizza Hut",
+      "type": "brand",
+      "aliases": [
+        "\u5fc5\u80dc\u5ba2"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-burger-king",
+      "name": "Burger King",
+      "type": "brand",
+      "aliases": [
+        "\u6c49\u5821\u738b"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-dicos",
+      "name": "Dicos",
+      "type": "brand",
+      "aliases": [
+        "\u5fb7\u514b\u58eb"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-wallace",
+      "name": "Wallace",
+      "type": "brand",
+      "aliases": [
+        "\u534e\u83b1\u58eb"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-tastien",
+      "name": "Tastien",
+      "type": "brand",
+      "aliases": [
+        "\u5854\u65af\u6c40"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-jollibee",
+      "name": "Jollibee",
+      "type": "brand",
+      "aliases": [
+        "\u5feb\u4e50\u8702"
+      ],
+      "regions": [
+        "HK"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-mos-burger",
+      "name": "MOS Burger",
+      "type": "brand",
+      "aliases": [
+        "\u6469\u65af\u6c49\u5821"
+      ],
+      "regions": [
+        "HK",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-subway",
+      "name": "Subway",
+      "type": "brand",
+      "aliases": [
+        "\u8d5b\u767e\u5473"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-dominos",
+      "name": "Domino's Pizza",
+      "type": "brand",
+      "aliases": [
+        "\u8fbe\u7f8e\u4e50"
+      ],
+      "regions": [
+        "CN",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-popeyes",
+      "name": "Popeyes",
+      "type": "brand",
+      "aliases": [],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-heytea",
+      "name": "HEYTEA",
+      "type": "brand",
+      "aliases": [
+        "\u559c\u8336"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-nayuki",
+      "name": "Nayuki",
+      "type": "brand",
+      "aliases": [
+        "\u5948\u96ea\u7684\u8336"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-chagee",
+      "name": "CHAGEE",
+      "type": "brand",
+      "aliases": [
+        "\u9738\u738b\u8336\u59ec"
+      ],
+      "regions": [
+        "CN",
+        "HK"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-chabaidao",
+      "name": "ChaPanda",
+      "type": "brand",
+      "aliases": [
+        "\u8336\u767e\u9053"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-guming",
+      "name": "Guming",
+      "type": "brand",
+      "aliases": [
+        "\u53e4\u8317"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-auntea-jenny",
+      "name": "Auntea Jenny",
+      "type": "brand",
+      "aliases": [
+        "\u6caa\u4e0a\u963f\u59e8"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-sexy-tea",
+      "name": "Sexy Tea",
+      "type": "brand",
+      "aliases": [
+        "\u8336\u989c\u60a6\u8272"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-shuyi",
+      "name": "Shuyi Tealicious",
+      "type": "brand",
+      "aliases": [
+        "\u4e66\u4ea6\u70e7\u4ed9\u8349"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-coco",
+      "name": "CoCo Fresh Tea & Juice",
+      "type": "brand",
+      "aliases": [
+        "\u90fd\u53ef"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-gong-cha",
+      "name": "Gong Cha",
+      "type": "brand",
+      "aliases": [
+        "\u8d21\u8336"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-yidiandian",
+      "name": "Yi Dian Dian",
+      "type": "brand",
+      "aliases": [
+        "\u4e00\u70b9\u70b9"
+      ],
+      "regions": [
+        "CN",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-starbucks",
+      "name": "Starbucks",
+      "type": "brand",
+      "aliases": [
+        "\u661f\u5df4\u514b"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-cotti",
+      "name": "Cotti Coffee",
+      "type": "brand",
+      "aliases": [
+        "\u5e93\u8fea\u5496\u5561"
+      ],
+      "regions": [
+        "CN",
+        "HK"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-tim-hortons",
+      "name": "Tim Hortons",
+      "type": "brand",
+      "aliases": [
+        "\u5929\u597d\u5496\u5561"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-zara",
+      "name": "Zara",
+      "type": "brand",
+      "aliases": [
+        "\u98d2\u62c9"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-hm",
+      "name": "H&M",
+      "type": "brand",
+      "aliases": [
+        "\u6d77\u6069\u65af\u83ab\u91cc\u65af"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-gu",
+      "name": "GU",
+      "type": "brand",
+      "aliases": [
+        "\u6781\u4f18"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-urban-revivo",
+      "name": "Urban Revivo",
+      "type": "brand",
+      "aliases": [
+        "UR"
+      ],
+      "regions": [
+        "CN",
+        "HK"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-peacebird",
+      "name": "Peacebird",
+      "type": "brand",
+      "aliases": [
+        "\u592a\u5e73\u9e1f"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-semir",
+      "name": "Semir",
+      "type": "brand",
+      "aliases": [
+        "\u68ee\u9a6c"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-balabala",
+      "name": "Balabala",
+      "type": "brand",
+      "aliases": [
+        "\u5df4\u62c9\u5df4\u62c9"
+      ],
+      "regions": [
+        "CN",
+        "HK"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-metersbonwe",
+      "name": "Metersbonwe",
+      "type": "brand",
+      "aliases": [
+        "\u7f8e\u7279\u65af\u90a6\u5a01"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-gap",
+      "name": "Gap",
+      "type": "brand",
+      "aliases": [
+        "\u76d6\u749e"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-new-balance",
+      "name": "New Balance",
+      "type": "brand",
+      "aliases": [
+        "\u65b0\u767e\u4f26"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-skechers",
+      "name": "Skechers",
+      "type": "brand",
+      "aliases": [
+        "\u65af\u51ef\u5947"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-fila",
+      "name": "FILA",
+      "type": "brand",
+      "aliases": [
+        "\u6590\u4e50"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-champion",
+      "name": "Champion",
+      "type": "brand",
+      "aliases": [
+        "\u51a0\u519b"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-crocs",
+      "name": "Crocs",
+      "type": "brand",
+      "aliases": [
+        "\u5361\u9a86\u9a70"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-ubras",
+      "name": "Ubras",
+      "type": "brand",
+      "aliases": [
+        "\u4f18\u9002"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-loreal-paris",
+      "name": "L'Oreal Paris",
+      "type": "brand",
+      "aliases": [
+        "\u5df4\u9ece\u6b27\u83b1\u96c5"
+      ],
+      "regions": [
+        "CN",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-perfect-diary",
+      "name": "Perfect Diary",
+      "type": "brand",
+      "aliases": [
+        "\u5b8c\u7f8e\u65e5\u8bb0"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-florasis",
+      "name": "Florasis",
+      "type": "brand",
+      "aliases": [
+        "\u82b1\u897f\u5b50"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-proya",
+      "name": "Proya",
+      "type": "brand",
+      "aliases": [
+        "\u73c0\u83b1\u96c5"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "brand-sephora",
+      "name": "Sephora",
+      "type": "brand",
+      "aliases": [
+        "\u4e1d\u8299\u5170"
+      ],
+      "regions": [
+        "CN",
+        "HK"
+      ],
+      "interests": [
+        "events",
+        "endorsements",
+        "achievements",
+        "reported-concerns"
+      ],
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    }
+  ]
+}

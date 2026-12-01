@@ -1,0 +1,136 @@
+{
+  "sources": [
+    {
+      "id": "source-mcd-cn-retail",
+      "entityId": "brand-mcdonalds",
+      "url": "https://www.mcdonalds.com.cn/news/news_list",
+      "publisher": "McDonald's China official news",
+      "kind": "official",
+      "language": "zh-Hans",
+      "region": "CN",
+      "reason": "Official brand-controlled website confirmed by branded search results and successful HTTPS GET (HTTP 200); robots.txt was reachable and the checked path is allowed as of 2026-11-28. Initial activation is limited to public HTML sources and manual refresh.",
+      "enabled": true,
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "source-mcd-hk-retail",
+      "entityId": "brand-mcdonalds",
+      "url": "https://www.mcdonalds.com.hk/latest-promotion/",
+      "publisher": "McDonald's Hong Kong official promotions",
+      "kind": "official",
+      "language": "zh-Hans",
+      "region": "HK",
+      "reason": "Official brand-controlled website confirmed by branded search results and successful HTTPS GET (HTTP 200); robots.txt was reachable and the checked path is allowed as of 2026-11-28. Initial activation is limited to public HTML sources and manual refresh.",
+      "enabled": true,
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "source-kfc-hk-retail",
+      "entityId": "brand-kfc",
+      "url": "https://www.kfchk.com/",
+      "publisher": "KFC Hong Kong official promotions and limited-time products",
+      "kind": "official",
+      "language": "zh-Hans",
+      "region": "HK",
+      "reason": "Official brand-controlled website confirmed by branded search results and successful HTTPS GET (HTTP 200); robots.txt was reachable and the checked path is allowed as of 2026-11-28. Initial activation is limited to public HTML sources and manual refresh.",
+      "enabled": true,
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "source-dicos-cn-retail",
+      "entityId": "brand-dicos",
+      "url": "https://www.dicos.com.cn/",
+      "publisher": "Dicos official Mainland China site",
+      "kind": "official",
+      "language": "zh-Hans",
+      "region": "CN",
+      "reason": "Official brand-controlled website confirmed by branded search results and successful HTTPS GET (HTTP 200); robots.txt was reachable and the checked path is allowed as of 2026-11-28. Initial activation is limited to public HTML sources and manual refresh.",
+      "enabled": true,
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "source-guming-cn-retail",
+      "entityId": "brand-guming",
+      "url": "https://www.gumingnc.com/",
+      "publisher": "Guming official Mainland China site",
+      "kind": "official",
+      "language": "zh-Hans",
+      "region": "CN",
+      "reason": "Official brand-controlled website confirmed by branded search results and successful HTTPS GET (HTTP 200); robots.txt was reachable and the checked path is allowed as of 2026-11-28. Initial activation is limited to public HTML sources and manual refresh.",
+      "enabled": true,
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "source-gu-hk-retail",
+      "entityId": "brand-gu",
+      "url": "https://www.gu-global.com/hk/",
+      "publisher": "GU Hong Kong official site and campaigns",
+      "kind": "official",
+      "language": "zh-Hans",
+      "region": "HK",
+      "reason": "Official brand-controlled website confirmed by branded search results and successful HTTPS GET (HTTP 200); robots.txt was reachable and the checked path is allowed as of 2026-11-28. Initial activation is limited to public HTML sources and manual refresh.",
+      "enabled": true,
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "source-gap-tw-retail",
+      "entityId": "brand-gap",
+      "url": "https://www.gap.tw/",
+      "publisher": "Gap Taiwan official site",
+      "kind": "official",
+      "language": "zh-Hant",
+      "region": "TW",
+      "reason": "Official brand-controlled website confirmed by branded search results and successful HTTPS GET (HTTP 200); robots.txt was reachable and the checked path is allowed as of 2026-11-28. Initial activation is limited to public HTML sources and manual refresh.",
+      "enabled": true,
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "source-zara-hk-retail",
+      "entityId": "brand-zara",
+      "url": "https://www.zara.com/hk/",
+      "publisher": "Zara Hong Kong official new collections and campaigns",
+      "kind": "official",
+      "language": "zh-Hans",
+      "region": "HK",
+      "reason": "Official brand-controlled website confirmed by branded search results and successful HTTPS GET (HTTP 200); robots.txt was reachable and the checked path is allowed as of 2026-11-28. Initial activation is limited to public HTML sources and manual refresh.",
+      "enabled": true,
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "source-skechers-hk-retail",
+      "entityId": "brand-skechers",
+      "url": "https://www.skechers.com.hk/",
+      "publisher": "Skechers Hong Kong official site",
+      "kind": "official",
+      "language": "zh-Hans",
+      "region": "HK",
+      "reason": "Official brand-controlled website confirmed by branded search results and successful HTTPS GET (HTTP 200); robots.txt was reachable and the checked path is allowed as of 2026-11-28. Initial activation is limited to public HTML sources and manual refresh.",
+      "enabled": true,
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "source-proya-cn-retail",
+      "entityId": "brand-proya",
+      "url": "https://www.proya-group.com/",
+      "publisher": "Proya official Mainland China site",
+      "kind": "official",
+      "language": "zh-Hans",
+      "region": "CN",
+      "reason": "Official brand-controlled website confirmed by branded search results and successful HTTPS GET (HTTP 200); robots.txt was reachable and the checked path is allowed as of 2026-11-28. Initial activation is limited to public HTML sources and manual refresh.",
+      "enabled": true,
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "source-starbucks-hk-storefront",
+      "entityId": "brand-starbucks",
+      "url": "https://onlinestore.starbucks.com.hk/",
+      "publisher": "Starbucks Hong Kong official online store campaigns",
+      "kind": "official",
+      "language": "zh-Hant",
+      "region": "HK",
+      "reason": "Official Starbucks Hong Kong pages link to this same-brand storefront. Its current homepage exposes named seasonal campaign collections, unlike the generic news landing pages. Activity dates are only recorded when the linked original page states them.",
+      "enabled": true,
+      "addedAt": "2026-11-29T00:00:00.000Z"
+    }
+  ]
+}

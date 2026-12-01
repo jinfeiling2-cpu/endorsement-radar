@@ -1,0 +1,9 @@
+node_modules
+.next
+.env*
+!.env.example
+tsconfig.tsbuildinfo
+.cursor/
+data/collect-cache.json
+data/personal-workspace.json
+data/personal-workspace.json.tmp

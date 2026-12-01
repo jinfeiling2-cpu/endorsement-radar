@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "description": "Example watchlist only. Names are not endorsement claims. Add sources through the AI handoff and review each source before importing.",
+  "entities": [
+    { "id": "sample-brand-01", "name": "Nike", "type": "brand", "aliases": [], "regions": ["Global", "US"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" },
+    { "id": "sample-brand-02", "name": "Adidas", "type": "brand", "aliases": [], "regions": ["Global", "Europe"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" },
+    { "id": "sample-brand-03", "name": "New Balance", "type": "brand", "aliases": [], "regions": ["Global"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" },
+    { "id": "sample-brand-04", "name": "On", "type": "brand", "aliases": ["On Running"], "regions": ["Global"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" },
+    { "id": "sample-brand-05", "name": "ANTA", "type": "brand", "aliases": ["安踏"], "regions": ["China"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" },
+    { "id": "sample-brand-06", "name": "Li-Ning", "type": "brand", "aliases": ["李宁"], "regions": ["China"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" },
+    { "id": "sample-brand-07", "name": "Adidas Originals", "type": "brand", "aliases": [], "regions": ["Global"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" },
+    { "id": "sample-brand-08", "name": "New Balance China", "type": "brand", "aliases": [], "regions": ["China"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" },
+    { "id": "sample-person-01", "name": "Iga Swiatek", "type": "person", "aliases": ["Iga Świątek"], "regions": ["Global", "Poland"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" },
+    { "id": "sample-person-02", "name": "Coco Gauff", "type": "person", "aliases": [], "regions": ["Global", "US"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" },
+    { "id": "sample-person-03", "name": "Kyrie Irving", "type": "person", "aliases": [], "regions": ["Global", "US"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" },
+    { "id": "sample-person-04", "name": "Klay Thompson", "type": "person", "aliases": [], "regions": ["Global", "US"], "interests": ["events", "endorsements"], "createdAt": "2026-01-01T00:00:00.000Z" }
+  ],
+  "sources": []
+}

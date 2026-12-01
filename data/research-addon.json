@@ -1,0 +1,170 @@
+﻿{
+    "entities":  [
+                     {
+                         "id":  "org-mgto",
+                         "name":  "Macao Government Tourism Office",
+                         "type":  "organization",
+                         "aliases":  [
+                                         "MGTO",
+                                         "澳門旅遊局"
+                                     ],
+                         "regions":  [
+                                         "MO"
+                                     ],
+                         "interests":  [
+                                           "events",
+                                           "achievements"
+                                       ],
+                         "createdAt":  "2026-11-26T00:00:00.000Z"
+                     },
+                     {
+                         "id":  "org-hkpl",
+                         "name":  "Hong Kong Public Libraries",
+                         "type":  "organization",
+                         "aliases":  [
+                                         "HKPL"
+                                     ],
+                         "regions":  [
+                                         "HK"
+                                     ],
+                         "interests":  [
+                                           "events"
+                                       ],
+                         "createdAt":  "2026-11-26T00:00:00.000Z"
+                     },
+                     {
+                         "id":  "org-tw-tourism",
+                         "name":  "Taiwan Tourism Administration",
+                         "type":  "organization",
+                         "aliases":  [
+                                         "台灣觀光署"
+                                     ],
+                         "regions":  [
+                                         "TW"
+                                     ],
+                         "interests":  [
+                                           "events"
+                                       ],
+                         "createdAt":  "2026-11-26T00:00:00.000Z"
+                     },
+                     {
+                         "id":  "org-cctv-sports",
+                         "name":  "CCTV Sports",
+                         "type":  "organization",
+                         "aliases":  [
+                                         "央视体育"
+                                     ],
+                         "regions":  [
+                                         "CN"
+                                     ],
+                         "interests":  [
+                                           "events",
+                                           "achievements"
+                                       ],
+                         "createdAt":  "2026-11-26T00:00:00.000Z"
+                     }
+                 ],
+    "sources":  [
+                    {
+                        "id":  "source-macau-gov-events",
+                        "entityId":  "org-mgto",
+                        "url":  "https://www.gov.mo/en/news/",
+                        "publisher":  "Macao SAR Government Portal",
+                        "kind":  "official",
+                        "language":  "en",
+                        "region":  "MO",
+                        "reason":  "Official news source; checked on 2026-11-26. Its page contains the current Light up Macao 2026 announcement. robots.txt allows crawling.",
+                        "enabled":  false,
+                        "addedAt":  "2026-11-26T00:00:00.000Z"
+                    },
+                    {
+                        "id":  "source-macau-light-up",
+                        "entityId":  "org-mgto",
+                        "url":  "https://www.gov.mo/en/news/414307/",
+                        "publisher":  "Macao SAR Government Portal: Light up Macao 2026",
+                        "kind":  "official",
+                        "language":  "en",
+                        "region":  "MO",
+                        "reason":  "Direct official announcement. Reachable and names 5 December 2026 as the commencement date. End date is not stated in the checked excerpt.",
+                        "enabled":  false,
+                        "addedAt":  "2026-11-26T00:00:00.000Z"
+                    },
+                    {
+                        "id":  "source-usopen-zheng",
+                        "entityId":  "person-zheng-qinwen",
+                        "url":  "https://www.usopen.org/en_US/news/articles/2024-08-03/zheng_qinwen_wins_chinas_first_singles_gold_medal_at_paris_2024_olympics.html",
+                        "publisher":  "US Open official article",
+                        "kind":  "official",
+                        "language":  "en",
+                        "region":  "Global/CN",
+                        "reason":  "Official tournament report titled Zheng Qinwen wins China\u0027s first singles gold medal at Paris 2024; page returned 200 on 2026-11-26.",
+                        "enabled":  false,
+                        "addedAt":  "2026-11-26T00:00:00.000Z"
+                    },
+                    {
+                        "id":  "source-huawei-annual",
+                        "entityId":  "brand-huawei",
+                        "url":  "https://www.huawei.com/en/annual-report",
+                        "publisher":  "Huawei Annual Reports",
+                        "kind":  "official",
+                        "language":  "en",
+                        "region":  "Global/CN",
+                        "reason":  "Official annual reports page; reachable in initial check, 200 response on 2026-11-26.",
+                        "enabled":  false,
+                        "addedAt":  "2026-11-26T00:00:00.000Z"
+                    },
+                    {
+                        "id":  "source-macau-hush-wellfest",
+                        "entityId":  "org-mgto",
+                        "url":  "https://www.gov.mo/en/news/414325/",
+                        "publisher":  "Macao SAR Government Portal: hush! Beach Concerts x Urban Sports Wellfest",
+                        "kind":  "official",
+                        "language":  "en",
+                        "region":  "MO",
+                        "reason":  "Official report says the event concluded successfully; checked 2026-11-26. The checked excerpt does not provide activity dates, so it remains an undated lead.",
+                        "enabled":  false,
+                        "addedAt":  "2026-11-27T00:00:00.000Z"
+                    }
+                ],
+    "findings":  [
+                     {
+                         "id":  "finding-macao-light-up-2026",
+                         "entityId":  "org-mgto",
+                         "sourceId":  "source-macau-light-up",
+                         "title":  "Light up Macao 2026: Starlight Transformation",
+                         "url":  "https://www.gov.mo/en/news/414307/",
+                         "summary":  "The official Macao SAR Government Portal says the 2026 edition commences on 5 December. The same page identifies the Macao Government Tourism Office as organizer. End date was not stated in the checked excerpt.",
+                         "startAt":  "2026-12-05",
+                         "dateStatus":  "dated",
+                         "capturedAt":  "2026-11-26T00:00:00.000Z",
+                         "status":  "upcoming",
+                         "verification":  "unreviewed"
+                     },
+                     {
+                         "id":  "finding-macao-hush-wellfest",
+                         "entityId":  "org-mgto",
+                         "sourceId":  "source-macau-hush-wellfest",
+                         "title":  "hush! Beach Concerts x Urban Sports Wellfest concluded successfully",
+                         "url":  "https://www.gov.mo/en/news/414325/",
+                         "summary":  "The Macao SAR Government Portal reports that the event concluded successfully. The checked excerpt does not establish event dates, so the app classifies it as an undated lead and does not treat it as a recent event.",
+                         "dateStatus":  "unknown",
+                         "capturedAt":  "2026-11-27T00:00:00.000Z",
+                         "status":  "unknown-date",
+                         "verification":  "unreviewed"
+                     }
+                 ],
+    "dossier":  [
+                    {
+                        "id":  "dossier-zheng-paris-gold",
+                        "entityId":  "person-zheng-qinwen",
+                        "sourceId":  "source-usopen-zheng",
+                        "title":  "Paris 2024 women\u0027s singles tennis gold medal",
+                        "url":  "https://www.usopen.org/en_US/news/articles/2024-08-03/zheng_qinwen_wins_chinas_first_singles_gold_medal_at_paris_2024_olympics.html",
+                        "summary":  "The official US Open article reports Zheng Qinwen won China\u0027s first singles gold medal in tennis at Paris 2024. The article page is reachable; its body text is client-rendered in this environment, so this is an attributed lead rather than a full local text extraction.",
+                        "kind":  "achievement",
+                        "evidenceStatus":  "official-record",
+                        "publishedAt":  "2024-08-03",
+                        "capturedAt":  "2026-11-26T00:00:00.000Z"
+                    }
+                ]
+}
